@@ -10177,6 +10177,29 @@
      "riga": 2
     }
    ]
+  },
+  {
+   "id": "20261221-172139",
+   "rilevato": "2026-12-21T17:21:39Z",
+   "excel": "2026-12-21T09:49",
+   "impronta": "0a8b7e37f2224ba5",
+   "n_unita": 25,
+   "mq_tot": 1804,
+   "canone_tot": 30750,
+   "eventi": [
+    {
+     "tipo": "rimossa",
+     "key": "capannina51",
+     "nome": "capannina 51",
+     "sezione": "VIA TUCIDIDE",
+     "pt": 58,
+     "sopp": 90,
+     "cort": 15,
+     "tot": 163,
+     "canone": 2100,
+     "riga": 17
+    }
+   ]
   }
  ]
 }
